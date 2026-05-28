@@ -1,0 +1,6 @@
+{
+  "name": "Security Assessment Lab",
+  "description": "An interactive educational simulator for vulnerability scanning, port status analysis, and security hardening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
